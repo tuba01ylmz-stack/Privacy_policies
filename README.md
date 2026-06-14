@@ -1,5 +1,8 @@
 # Privacy_policies
 web programlama sunum demosu
+
+
+
 <img width="547" height="711" alt="Ekran görüntüsü 2026-06-14 190025" src="https://github.com/user-attachments/assets/4ab6d291-6143-4332-84f8-46550954b9f6" />
 <img width="1920" height="1080" alt="Ekran Görüntüsü (911)" src="https://github.com/user-attachments/assets/bcb125dd-c238-4732-8151-378c8e27825f" />
 <img width="1920" height="1080" alt="Ekran Görüntüsü (912)" src="https://github.com/user-attachments/assets/89f543a1-0809-4346-bdef-3899536caa0d" />
