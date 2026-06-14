@@ -1,5 +1,5 @@
 # Privacy_policies
-web programlama sunum demosu
+web programlama sunum demosu görselleri
 
 
 
